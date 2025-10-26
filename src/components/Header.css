@@ -1,0 +1,19 @@
+.header {
+  background: #f4ce14;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.header a {
+  text-decoration: none;
+  margin: 0 1rem;
+  color: #333;
+  font-weight: 500;
+}
